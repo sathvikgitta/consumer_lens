@@ -7,6 +7,8 @@ import { NextResponse } from "next/server";
 import * as cheerio from "cheerio";
 
 export const runtime = "nodejs";
+// Room for slow sites: internal fetch timeout is 15s; Vercel default may be lower.
+export const maxDuration = 60;
 
 const MAX_BYTES = 2_000_000;
 const JARGON_WORDS = [
