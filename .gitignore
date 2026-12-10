@@ -11,5 +11,8 @@ out/
 npm-debug.log*
 .vercel
 
+# platform deploy staging (site-deploy skill)
+.zcode-site/
+
 # local env files (this app needs none, but keep them out anyway)
 .env*
