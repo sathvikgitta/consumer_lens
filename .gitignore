@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+
+# local env files (this app needs none, but keep them out anyway)
+.env*
